@@ -4,6 +4,8 @@ HobHub is a hobby-based social networking app that connects people through share
 
 This repository is the frontend: a React + TypeScript SPA built with Vite. It runs in the browser (deployed on Vercel) and compiles to native iOS and Android apps via Capacitor.
 
+**Live app:** https://hobhub-frontend.vercel.app/
+
 > **Status:** Work in progress — core features are implemented, polish and additional features are planned.
 
 ## Tech Stack
